@@ -2,6 +2,10 @@ import model.Product;
 import model.User;
 import model.Customer;
 import model.Admin;
+import model.CardPayment;
+import model.UPIPayment;
+import model.Payment;
+
 class Main{
     public static void main(String[] args){
 //         Product p1=new Product(1,"watch",500,12);
@@ -19,22 +23,31 @@ class Main{
 
 // p1.displayProduct();
 
-User u1 = new Customer(
-    101,
-    "Deepan",
-    "deepan@gmail.com",
-    "password123",
-    "Coimbatore",
-    "9876543210"
-);
-        User u2 = new Admin(
-    102, "Arun", "arun@gmail.com",
-    "pass456", "IT", "System Administrator"
-);
+// User u1 = new Customer(
+//     101,
+//     "Deepan",
+//     "deepan@gmail.com",
+//     "password123",
+//     "Coimbatore",
+//     "9876543210"
+// );
+//         User u2 = new Admin(
+//     102, "Arun", "arun@gmail.com",
+//     "pass456", "IT", "System Administrator"
+// );
 
-        //User u1 = new Customer();
-//u1.displayCustomer();
-u1.displayRole();
-u2.displayRole();
+//         //User u1 = new Customer();
+// //u1.displayCustomer();
+// u1.displayRole();
+// u2.displayRole();
+
+Payment p1=new CardPayment();
+Payment p2=new UPIPayment();
+
+p1.pay(1200);
+p1.paymentMessage();
+
+p2.pay(3400);
+p2.paymentMessage();
     }
 }
