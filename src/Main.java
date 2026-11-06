@@ -1,7 +1,7 @@
 import model.Product;
 import model.User;
 import model.Customer;
-
+import model.Admin;
 class Main{
     public static void main(String[] args){
 //         Product p1=new Product(1,"watch",500,12);
@@ -19,7 +19,7 @@ class Main{
 
 // p1.displayProduct();
 
-Customer c1 = new Customer(
+Customer u1 = new Customer(
     101,
     "Deepan",
     "deepan@gmail.com",
@@ -27,7 +27,14 @@ Customer c1 = new Customer(
     "Coimbatore",
     "9876543210"
 );
-c1.displayCustomer();
-c1.displayRole();
+        User u2 = new Admin(
+    102, "Arun", "arun@gmail.com",
+    "pass456", "IT", "System Administrator"
+);
+
+        //User u1 = new Customer();
+u1.displayCustomer();
+u1.displayRole();
+u2.displayRole();
     }
 }
