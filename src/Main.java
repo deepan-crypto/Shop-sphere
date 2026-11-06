@@ -5,6 +5,12 @@ import model.Admin;
 import model.CardPayment;
 import model.UPIPayment;
 import model.Payment;
+import payment.PaymentGateway;
+import payment.CardPayment;
+import payment.UPIPayment;
+import payment.CashOnDelivery;
+
+
 
 class Main{
     public static void main(String[] args){
@@ -41,13 +47,23 @@ class Main{
 // u1.displayRole();
 // u2.displayRole();
 
-Payment p1=new CardPayment();
-Payment p2=new UPIPayment();
+// Payment p1=new CardPayment();
+// Payment p2=new UPIPayment();
 
-p1.pay(1200);
-p1.paymentMessage();
+// p1.pay(1200);
+// p1.paymentMessage();
 
-p2.pay(3400);
-p2.paymentMessage();
+// p2.pay(3400);
+// p2.paymentMessage();
+        
+          PaymentGateway  p1 = new CardPayment();
+     p1.pay(1200);
+
+     PaymentGateway p2 = new UPIPayment();
+        p2.pay(3400);
+
+          PaymentGateway p3 = new CashOnDelivery();
+        p3.pay(2500);
+
     }
 }
