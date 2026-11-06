@@ -31,4 +31,20 @@ public class User{
         return email;
     }
 
+    public void displayRole(){
+    System.out.println("I am a User");
 }
+
+}
+
+
+
+
+/*
+Inheritance is a fundamental concept in Object-Oriented Programming (OOP) 
+that allows a new class to acquire the properties (fields) and behaviors (methods) of an existing class.
+ It establishes a parent-child relationship, enabling code reusability and hierarchical classifications.
+
+
+ The primary purpose of the extends keyword is to build a child class (subclass) based on an existing parent class (superclass). It serves several key purposes:
+*/

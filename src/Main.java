@@ -28,6 +28,6 @@ Customer c1 = new Customer(
     "9876543210"
 );
 c1.displayCustomer();
-
+c1.displayRole();
     }
 }
