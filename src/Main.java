@@ -19,7 +19,7 @@ class Main{
 
 // p1.displayProduct();
 
-Customer u1 = new Customer(
+User u1 = new Customer(
     101,
     "Deepan",
     "deepan@gmail.com",
@@ -33,7 +33,7 @@ Customer u1 = new Customer(
 );
 
         //User u1 = new Customer();
-u1.displayCustomer();
+//u1.displayCustomer();
 u1.displayRole();
 u2.displayRole();
     }
