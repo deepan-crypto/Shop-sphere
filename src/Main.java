@@ -2,13 +2,11 @@ import model.Product;
 import model.User;
 import model.Customer;
 import model.Admin;
-import model.CardPayment;
-import model.UPIPayment;
-import model.Payment;
 import payment.PaymentGateway;
 import payment.CardPayment;
 import payment.UPIPayment;
 import payment.CashOnDelivery;
+import payment.ReceiptGenerator;
 
 
 
@@ -64,6 +62,13 @@ class Main{
 
           PaymentGateway p3 = new CashOnDelivery();
         p3.pay(2500);
+
+        PaymentGateway payment = new UPIPayment();
+
+payment.pay(1500);
+payment.paymentStatus();
+
+PaymentGateway.showSupportedPayments();
 
     }
 }
