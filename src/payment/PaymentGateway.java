@@ -11,4 +11,12 @@ static void showSupportedPayments(){
     System.out.println("Supported payments  : UPI,Card,Cash on Deleivery");
 
 }
+    default void paymentFailure() {
+        printMessage("Payment failed!");
+    }
+
+    private void printMessage(String message) {
+        System.out.println(message);
+    }
+
 }
