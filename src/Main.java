@@ -7,8 +7,8 @@ import payment.CardPayment;
 import payment.UPIPayment;
 import payment.CashOnDelivery;
 import payment.ReceiptGenerator;
-
-
+import service.OrderService;
+import model.OrderItem;
 
 class Main{
     public static void main(String[] args){
@@ -54,21 +54,37 @@ class Main{
 // p2.pay(3400);
 // p2.paymentMessage();
         
-          PaymentGateway  p1 = new CardPayment();
-     p1.pay(1200);
+//           PaymentGateway  p1 = new CardPayment();
+//      p1.pay(1200);
 
-     PaymentGateway p2 = new UPIPayment();
-        p2.pay(3400);
+//      PaymentGateway p2 = new UPIPayment();
+//         p2.pay(3400);
 
-          PaymentGateway p3 = new CashOnDelivery();
-        p3.pay(2500);
+//           PaymentGateway p3 = new CashOnDelivery();
+//         p3.pay(2500);
 
-        PaymentGateway payment = new UPIPayment();
+//         PaymentGateway payment = new UPIPayment();
 
-payment.pay(1500);
-payment.paymentStatus();
+// payment.pay(1500);
+// payment.paymentStatus(); 
 
-PaymentGateway.showSupportedPayments();
+// PaymentGateway.showSupportedPayments();
+
+// PaymentGateway gateway = new CardPayment();
+
+// OrderService order = new OrderService(gateway);
+
+// order.placeOrder(3400);
+
+Product watch = new Product(1, "Watch", 500, 12);
+
+OrderItem item = new OrderItem(watch, 3);
+
+watch.setPrice(700);
+
+System.out.println(item.getUnitPrice());
+System.out.println(item.calculateSubtotal());
+System.out.println(watch.getPrice());
 
     }
 }
