@@ -30,5 +30,23 @@ public double calculateTotal() {
  public void addItem(OrderItem item) {
    items.add(item);
 }
+public void removeItem(OrderItem item) {
+  items.remove(item);
+}
+
+public void displayOrder() {
+    System.out.println("Order ID: " + orderId);
+    System.out.println("Customer: " + customer.getName());
+
+    for (OrderItem item : items) {
+        System.out.println("Product: " + item.getProduct().getProductName());
+        System.out.println("Quantity: " + item.getQuantity());
+        System.out.println("Unit Price: " + item.getUnitPrice());
+        System.out.println("Subtotal: " + item.calculateSubtotal());
+    }
+
+    System.out.println("Total Amount: " + calculateTotal());
+    System.out.println("Order Status: " + orderStatus);
+}
 
 }
