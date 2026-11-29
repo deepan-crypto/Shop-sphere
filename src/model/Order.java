@@ -25,6 +25,7 @@ public double calculateTotal() {
                tot += item.calculateSubtotal();
 
     }
+    return tot;
  }
 
  public void addItem(OrderItem item) {

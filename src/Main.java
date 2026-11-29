@@ -86,24 +86,23 @@ class Main{
 // System.out.println(item.getUnitPrice());
 // System.out.println(item.calculateSubtotal());
 // System.out.println(watch.getPrice());
+Product watch = new Product(1, "Watch", 500, 10);
+Product keyboard = new Product(2, "Keyboard", 1000, 5);
 
 Customer customer = new Customer(
-    1,
-    "Deepan",
-    "deepan@gmail.com",
-    "12345",
-    "Coimbatore",
-    "9876543210"
+    1, "Deepan", "deepan@gmail.com",
+    "12345", "Coimbatore", "9876543210"
 );
 
 Order order = new Order(101, customer);
-Product watch = new Product(1, "Watch", 500, 10);
 
 OrderItem item1 = new OrderItem(watch, 3);
-
+OrderItem item2 = new OrderItem(keyboard, 2);
 
 order.addItem(item1);
+order.addItem(item2);
 
+order.displayOrder();
 
     }
 }
