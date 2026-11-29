@@ -2,14 +2,15 @@ package model;
 public class Customer extends User{
     private String address;
     private String phoneNumber;
-
-    public Customer(int userId,String name,String email,String password,String address,String phoneNumber){
+    private Cart cart;
+    public Customer(int userId,String name,String email,String password,String address,String phoneNumber,Cart cart){
         super(userId,name,email,password);
         this.address=address;
         this.phoneNumber=phoneNumber;
+        this.cart=new Cart(this);
     }
 
-
+    
     public void displayCustomer(){
         System.out.println("user Id :"+getUserId());
         System.out.println("name :"+ getName());
@@ -22,6 +23,10 @@ public class Customer extends User{
     public void displayRole(){
     System.out.println("I am a Customer");
 }
+public Cart getCart() {
+    return cart;
+}
+
     
     }
 

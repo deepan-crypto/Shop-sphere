@@ -104,5 +104,16 @@ order.addItem(item2);
 
 order.displayOrder();
 
+
+Cart cart = customer.getCart();
+
+Product watch = new Product(1, "Watch", 500, 10);
+
+CartItem item = new CartItem(watch, 2);
+
+cart.addItem(item);
+
+cart.displayCart();
+
     }
 }
