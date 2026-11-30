@@ -10,6 +10,8 @@ import payment.ReceiptGenerator;
 import service.OrderService;
 import model.OrderItem;
 import model.Order;
+import model.Cart;
+import model.CartItem;
 
 class Main{
     public static void main(String[] args){
@@ -94,20 +96,7 @@ Customer customer = new Customer(
     "12345", "Coimbatore", "9876543210"
 );
 
-Order order = new Order(101, customer);
-
-OrderItem item1 = new OrderItem(watch, 3);
-OrderItem item2 = new OrderItem(keyboard, 2);
-
-order.addItem(item1);
-order.addItem(item2);
-
-order.displayOrder();
-
-
 Cart cart = customer.getCart();
-
-Product watch = new Product(1, "Watch", 500, 10);
 
 CartItem item = new CartItem(watch, 2);
 

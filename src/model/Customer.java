@@ -3,7 +3,7 @@ public class Customer extends User{
     private String address;
     private String phoneNumber;
     private Cart cart;
-    public Customer(int userId,String name,String email,String password,String address,String phoneNumber,Cart cart){
+    public Customer(int userId,String name,String email,String password,String address,String phoneNumber){
         super(userId,name,email,password);
         this.address=address;
         this.phoneNumber=phoneNumber;
