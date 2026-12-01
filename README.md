@@ -1,4 +1,4 @@
-https://github.com/deepan-crypto/Shop-sphere.gitShopSphere/
+https://github.com/deepan-crypto/Shop-sphere.git
 
 │
 ├── src/
