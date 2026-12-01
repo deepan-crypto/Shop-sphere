@@ -39,4 +39,27 @@ public void displayCart() {
     }
     System.out.println("Cart Total: " + calculateCartTotal());
 }
+
+
+public Order convertToOrder(int orderId) {
+
+    Order order = new Order(orderId, customer);
+
+    for (CartItem item : items) {
+
+        OrderItem orderItem = new OrderItem(
+            item.getProduct(),
+            item.getQuantity()
+        );
+
+        order.addItem(orderItem);
+    }
+   public void clearCart() {
+    items.clear();
+}
+    return order;
+}
+   
+
+
 }

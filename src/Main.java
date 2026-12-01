@@ -99,10 +99,14 @@ Customer customer = new Customer(
 Cart cart = customer.getCart();
 
 CartItem item = new CartItem(watch, 2);
-
+CartItem item2 = new CartItem(keyboard, 1);
+cart.addItem(item2);
 cart.addItem(item);
 
-cart.displayCart();
 
+
+Order order = cart.convertToOrder(101);
+
+order.displayOrder();
     }
 }
